@@ -1,6 +1,6 @@
 /* Offline-Cache: zuerst aus dem Cache, im Hintergrund aktualisieren.
    Bei größeren Änderungen VERSION hochzählen. */
-const VERSION = "v1";
+const VERSION = "v2";
 const FILES = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png", "plan.pdf"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

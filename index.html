@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef1f4">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#12181e">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2EFEB">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1C1B1A">
 <title>EFH Gommern – Stromkreise</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
@@ -17,20 +17,21 @@
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-  --bg:#eef1f4; --panel:#ffffff; --ink:#18212b; --muted:#5d6b79; --line:#d3dae1;
-  --accent:#0b5cad; --accent-soft:#e1edf9; --hit:#ffe27a; --warn:#9a5b00; --warn-bg:#fff3d9;
+  /* Farben: Palette Nr. 17 (Warmes Grau, Kohlenschwarz, Königsblau) */
+  --bg:#F2EFEB; --panel:#FBFAF8; --ink:#222120; --muted:#6B655E; --line:#DDD7CF;
+  --accent:#254FAF; --on-accent:#FFFFFF; --accent-soft:#E2E8F5; --hit:#FFE27A; --warn:#8A5A00; --warn-bg:#F6EAD2;
   --l1:#9c5f2a; --l2:#1d242c; --l3:#8c949c;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#12181e; --panel:#1b232b; --ink:#e7ecf1; --muted:#98a6b3; --line:#2c3743;
-    --accent:#6db0f2; --accent-soft:#1c3247; --hit:#7a6a1c; --warn:#f0b75a; --warn-bg:#33290f;
+    --bg:#1C1B1A; --panel:#262523; --ink:#EEEBE7; --muted:#A39D96; --line:#3A3835;
+    --accent:#8EA8F0; --on-accent:#1C1B1A; --accent-soft:#263049; --hit:#6E5E1A; --warn:#F0B75A; --warn-bg:#332A14;
     --l1:#c68646; --l2:#cfd6dd; --l3:#8c949c;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#12181e; --panel:#1b232b; --ink:#e7ecf1; --muted:#98a6b3; --line:#2c3743;
-  --accent:#6db0f2; --accent-soft:#1c3247; --hit:#7a6a1c; --warn:#f0b75a; --warn-bg:#33290f;
+  --bg:#1C1B1A; --panel:#262523; --ink:#EEEBE7; --muted:#A39D96; --line:#3A3835;
+  --accent:#8EA8F0; --on-accent:#1C1B1A; --accent-soft:#263049; --hit:#6E5E1A; --warn:#F0B75A; --warn-bg:#332A14;
   --l1:#c68646; --l2:#cfd6dd; --l3:#8c949c;
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
@@ -53,7 +54,7 @@ h1{font-size:20px;margin:0 0 2px;letter-spacing:-.01em}
 .chip{font:inherit;font-size:14px;min-height:38px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer;transition:transform 120ms var(--ease-out),background-color 120ms,border-color 120ms}
 .chip:active,details>summary:active{transform:scale(.98)}
 @media (hover:hover) and (pointer:fine){.chip:hover{border-color:var(--accent)}details>summary:hover{background:var(--accent-soft);border-radius:10px}}
-.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .sp{flex:1}
 .count{font-size:13px;color:var(--muted);margin-top:6px}
 main{max-width:900px;margin:0 auto;padding:4px 14px 40px}
